@@ -1,13 +1,12 @@
 Sabor Express (CLI)
 
-Projeto em Python desenvolvido para praticar fundamentos da linguagem, estruturação em funções, manipulação de listas e dicionários, tratamento de exceções e interação via linha de comando (CLI).
+Projeto em **Python** desenvolvido para praticar fundamentos da linguagem, estruturação em funções, manipulação de listas, dicionários e laços de repetição, tratamento de exceções e interação via linha de comando (CLI).
 
-Funcionalidades
+Estrutura do projeto
 
-- Cadastrar restaurante: adiciona um novo restaurante com nome, categoria e status inicial inativo (`ativo: False`).
-- Listar restaurantes: exibe os restaurantes cadastrados com nome, categoria e estado (`Ativado` ou `Desativado`).
-- Alternar estado: localiza um restaurante pelo nome (sem diferenciar maiúsculas/minúsculas) e alterna entre ativo e inativo.
-- Limpeza de terminal: adapta o comando de limpeza de tela para Windows (`cls`)
-
-
+- app.py: aplicação CLI interativa para cadastro, listagem e alteração de estado (`ativo`/`inativo`) de restaurantes em memória.
+- exercicios/listas_e_loops.py: menu interativo com exercícios de listas, `for`, `range`, `sum()`, `len()` e `datetime.date`.
+- exercicios/condicionais.py: funções de verificação lógica para par/ímpar, faixa etária, validação de usuário/senha e quadrante cartesiano.
+- exercicios/dicionarios.py: prática de operações em dicionários (atualização, inserção, remoção, *dictionary comprehension*, verificação de chaves e contagem de frequência de palavras).
+- .gitignore: ignora caches do Python, ambientes virtuais e arquivos de editor.
 
